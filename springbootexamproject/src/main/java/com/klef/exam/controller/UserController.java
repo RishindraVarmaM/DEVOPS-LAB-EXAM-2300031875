@@ -19,7 +19,7 @@ import com.klef.exam.repository.UserRepository;
 
 @RestController
 @RequestMapping("/api/users")
-@CrossOrigin("*")
+@CrossOrigin("*") 
 public class UserController 
 {
 
